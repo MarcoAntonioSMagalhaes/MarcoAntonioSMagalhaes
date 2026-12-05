@@ -57,6 +57,6 @@ Minha especialidade é desenhar e construir **arquiteturas baseadas em microsser
 ### 📊 Métricas & Atividade
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=MarcoAntonioSMagalhaes&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MarcoAntonioSMagalhaes&layout=compact&langs_count=8&theme=tokyonight"/>
+  <img height="165em" src="https://github-readme-stats-fast.vercel.app/api?username=MarcoAntonioSMagalhaes&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+  <img height="165em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=MarcoAntonioSMagalhaes&layout=compact&langs_count=8&theme=tokyonight"/>
 </div>
